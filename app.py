@@ -3,14 +3,10 @@ import json
 import re
 import io
 import asyncio
-import nest_asyncio
 import streamlit as st
 import docx
 from docx.shared import Pt
 
-# Force the standard asyncio loop
-asyncio.set_event_loop_policy(asyncio.DefaultEventLoopPolicy())
-nest_asyncio.apply()
 
 # Streamlit Page Config (Must be first)
 st.set_page_config(page_title="AI Resume Strategist", layout="wide", initial_sidebar_state="collapsed")
